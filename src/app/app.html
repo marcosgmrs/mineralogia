@@ -1,36 +1,11 @@
-<main class="main">
-  <div class="container">
-    <header class="header">
-      <h1>{{ title() }}</h1>
-      <p>Descubra as propriedades místicas e geológicas dos cristais</p>
-    </header>
+<nav>
+  <span class="nav-logo">⬡ Mineralogia</span>
+  <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Início</a>
+  <a routerLink="/catalogo" routerLinkActive="active">Catálogo</a>
+  <a routerLink="/quiz" routerLinkActive="active">Quiz</a>
+  <a routerLink="/sobre" routerLinkActive="active">Sobre</a>
+</nav>
 
-    <!-- Lista de Cristais -->
-    <section class="cristais-grid">
-      @for (cristal of cristais; track cristal.nome) {
-        <div class="cristal-card" (click)="selecionarCristal(cristal)">
-          <div class="cristal-cor" [style.background-color]="getCorHex(cristal.cor)"></div>
-          <h3>{{ cristal.nome }}</h3>
-          <p class="cor-label">{{ cristal.cor }}</p>
-        </div>
-      }
-    </section>
-
-    <!-- Detalhes do Cristal Selecionado -->
-    @if (cristalSelecionado()) {
-      <section class="detalhes-cristal">
-        <h2>{{ cristalSelecionado().nome }}</h2>
-        <div class="detalhes-grid">
-          <div class="detalhe-card">
-            <h3>🔮 Propriedade Mística</h3>
-            <p>{{ cristalSelecionado().uso }}</p>
-          </div>
-          <div class="detalhe-card">
-            <h3>⛰️ Origem Geológica</h3>
-            <p>{{ cristalSelecionado().origem }}</p>
-          </div>
-        </div>
-      </section>
-    }
-  </div>
-</main>
+<div class="conteudo">
+  <router-outlet />
+</div>
