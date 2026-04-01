@@ -1,1 +1,61 @@
-<p>quiz works!</p>
+@if (!finalizado()) {
+  <div class="quiz-container">
+    <div class="quiz-header">
+      <h2>Quiz — Ciência ou Misticismo?</h2>
+      <div class="quiz-progresso">
+        <span>{{ indiceAtual() + 1 }} / {{ total }}</span>
+        <div class="barra-fundo">
+          <div class="barra-progresso" [style.width.%]="((indiceAtual() + 1) / total) * 100"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pergunta-card">
+      <div class="mineral-label">{{ perguntaAtual.mineral }}</div>
+      <p class="afirmacao">"{{ perguntaAtual.afirmacao }}"</p>
+
+      <div class="opcoes">
+        <button
+          class="opcao"
+          [class.correta]="respostaAtual() === 'esoterica' && perguntaAtual.tipo === 'esoterica'"
+          [class.errada]="respostaAtual() === 'esoterica' && perguntaAtual.tipo !== 'esoterica'"
+          [class.revelada]="respostaAtual() !== null && perguntaAtual.tipo === 'esoterica'"
+          (click)="responder('esoterica')"
+          [disabled]="respostaAtual() !== null">
+          🔮 Esotérica
+        </button>
+        <button
+          class="opcao"
+          [class.correta]="respostaAtual() === 'cientifica' && perguntaAtual.tipo === 'cientifica'"
+          [class.errada]="respostaAtual() === 'cientifica' && perguntaAtual.tipo !== 'cientifica'"
+          [class.revelada]="respostaAtual() !== null && perguntaAtual.tipo === 'cientifica'"
+          (click)="responder('cientifica')"
+          [disabled]="respostaAtual() !== null">
+          ⛏️ Científica
+        </button>
+      </div>
+
+      @if (respostaAtual() !== null) {
+        <div class="feedback" [class.acerto]="respostaAtual() === perguntaAtual.tipo">
+          @if (respostaAtual() === perguntaAtual.tipo) {
+            <span>✓ Correto — {{ pontos() }} ponto(s)</span>
+          } @else {
+            <span>✗ Errado — era {{ perguntaAtual.tipo === 'esoterica' ? 'esotérica' : 'científica' }}</span>
+          }
+        </div>
+        <button class="btn-proxima" (click)="proxima()">
+          {{ indiceAtual() + 1 === total ? 'Ver resultado' : 'Próxima →' }}
+        </button>
+      }
+    </div>
+  </div>
+} @else {
+  <div class="resultado">
+    <div class="resultado-placar">
+      <span class="placar-numero">{{ pontos() }}</span>
+      <span class="placar-total">/ {{ total }}</span>
+    </div>
+    <h2>{{ mensagemFinal }}</h2>
+    <button class="btn-reiniciar" (click)="reiniciar()">Tentar novamente</button>
+  </div>
+}
