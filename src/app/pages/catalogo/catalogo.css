@@ -100,3 +100,28 @@
   transform: translateX(4px);
   color: var(--cor-dourado);
 }
+
+@media (max-width: 768px) {
+  .mineral-preview {
+    display: none;
+  }
+
+  .mineral-card {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .mineral-cor {
+    width: 36px;
+    height: 36px;
+  }
+
+  .mineral-info h3 {
+    font-size: 14px;
+  }
+
+  .mineral-meta {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+}

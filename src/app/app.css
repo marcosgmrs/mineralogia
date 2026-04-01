@@ -44,3 +44,26 @@ nav a.active {
   margin: 0 auto;
   padding: 40px 24px;
 }
+
+@media (max-width: 768px) {
+  nav {
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 2px;
+  }
+
+  .nav-logo {
+    width: 100%;
+    margin-bottom: 4px;
+    font-size: 14px;
+  }
+
+  nav a {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .conteudo {
+    padding: 24px 16px;
+  }
+}

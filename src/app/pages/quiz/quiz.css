@@ -188,3 +188,28 @@
   border-color: var(--cor-dourado);
   color: var(--cor-dourado);
 }
+
+@media (max-width: 768px) {
+  .mineral-hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .mineral-circulo {
+    width: 72px;
+    height: 72px;
+  }
+
+  .mineral-titulo h1 {
+    font-size: 26px;
+  }
+
+  .secoes {
+    grid-template-columns: 1fr;
+  }
+
+  .afirmacao {
+    font-size: 15px;
+  }
+}

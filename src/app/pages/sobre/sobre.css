@@ -150,3 +150,23 @@
   opacity: 0.7;
   color: var(--cor-dourado);
 }
+
+@media (max-width: 768px) {
+  .sobre-hero {
+    padding: 32px 16px 24px;
+  }
+
+  .sobre-hero h1 {
+    font-size: 26px;
+  }
+
+  .sobre-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .criador {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
