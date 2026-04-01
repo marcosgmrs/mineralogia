@@ -1,59 +1,69 @@
-# Mineralogia
+# ⬡ Mineralogia
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.5.
+> *"Qual a função da ferrita?"*  
+> *"Afastar as energias ruins."*  
+> — seguido de risadas
 
-## Development server
+Um catálogo honesto sobre minerais — com as propriedades científicas que a geologia comprova e as propriedades esotéricas que o mercado vende.
 
-To start a local development server, run:
+## 🌐 Demo
 
+**[mineralogia.vercel.app](https://mineralogia.vercel.app)**
+
+---
+
+## 📖 Sobre o projeto
+
+Este site nasceu de uma piada numa aula de mineralogia e virou um exercício de programação com propósito — mostrar o contraste entre o que a ciência diz sobre os minerais e o que o mercado esotérico vende.
+
+Não somos contra o misticismo. Somos contra vender quartzo por R$200 dizendo que cura depressão.
+
+⚠️ *Procure um médico, não uma cristaloterapista.*
+
+---
+
+## ✨ Funcionalidades
+
+- **Catálogo** — lista de minerais com fórmula química, dureza e sistema cristalino
+- **Detalhe** — página individual com propriedade esotérica, comentário científico e curiosidade revelável
+- **Quiz** — adivinhe se a afirmação é científica ou esotérica
+- **Responsivo** — funciona em desktop e mobile
+
+---
+
+## 🛠️ Tecnologias
+
+- Angular 21
+- TypeScript
+- CSS puro com variáveis e media queries
+- Google Fonts — Cinzel Decorative + Inter
+- Deploy na Vercel
+
+---
+
+## 👥 Autores
+
+| Autor | GitHub |
+|---|---|
+| Marcos Guimarães | [@marcosgmrs](https://github.com/marcosgmrs) |
+| Vistructa | [@Vistructa](https://github.com/Vistructa) |
+
+---
+
+## 🚀 Rodando localmente
 ```bash
-ng serve
+git clone https://github.com/marcosgmrs/mineralogia.git
+cd mineralogia
+npm install
+npm start
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+Acessa `http://localhost:4200`
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
+Salva com **⌘ + S** e faz o commit:
 ```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+git add .
+git commit -m "adiciona README do projeto"
+git push origin main
+git push upstream main:feature/mineralogia
