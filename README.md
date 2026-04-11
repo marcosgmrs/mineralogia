@@ -59,11 +59,3 @@ npm start
 ```
 
 Acessa `http://localhost:4200`
-```
-
-Salva com **⌘ + S** e faz o commit:
-```
-git add .
-git commit -m "adiciona README do projeto"
-git push origin main
-git push upstream main:feature/mineralogia
