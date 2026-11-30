@@ -4,3 +4,6 @@ node_modules
 .DS_Store
 .angular/
 .claude/
+
+# Build (gerado pela Vercel e pelo ng build)
+/dist
