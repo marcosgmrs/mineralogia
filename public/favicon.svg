@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Mineralogia</title>
+  <rect width="32" height="32" rx="7" fill="#0a0a0a"/>
+  <path d="M16 5.2 25.4 10.6v10.8L16 26.8 6.6 21.4V10.6z" fill="none" stroke="#e2e2e2" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M16 11.4 20.1 13.7v4.6L16 20.6l-4.1-2.3v-4.6z" fill="#a78bfa"/>
+</svg>

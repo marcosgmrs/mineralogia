@@ -1,11 +1,22 @@
-import { Component, ChangeDetectionStrategy } from "@angular/core";
-import { RouterLink, RouterOutlet, RouterLinkActive } from "@angular/router";
+import { Component, inject } from "@angular/core";
+import { RouterLink, RouterLinkActive, RouterOutlet } from "@angular/router";
+import { SITE } from "./site.config";
+import { TemaService } from "./core/tema.service";
+import { Acessibilidade } from "./layout/acessibilidade/acessibilidade";
 
 @Component({
   selector: "app-root",
-  imports: [RouterLink, RouterOutlet, RouterLinkActive],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive, Acessibilidade],
   templateUrl: "./app.html",
-  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: "./app.css",
 })
-export class App {}
+export class App {
+  protected readonly site = SITE;
+  protected readonly tema = inject(TemaService);
+
+  // Com <base href="/">, um href="#conteudo" levaria para a home; então o foco vai direto pro <main>
+  protected pularParaConteudo(evento: Event) {
+    evento.preventDefault();
+    document.getElementById("conteudo")?.focus();
+  }
+}
